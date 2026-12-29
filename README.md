@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD041 -->
+
 <p><a href="https://hiberius.github.io/hiberius-unicode-toolkit/"><picture><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="Remove invisible characters. Keyboard keys spell HELLO. In the middle there is an extra pink key, U+200B: a character that is there and nobody sees."></picture></a></p>
 
 # Find and remove invisible characters in any text
